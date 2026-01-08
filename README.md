@@ -38,4 +38,4 @@ cd task-tracker-cli
 
 ## 🔗 Project URL
 
-https://github.com/jeevatrippy/Task-Tracker-Python
+https://roadmap.sh/projects/task-tracker
