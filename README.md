@@ -32,3 +32,10 @@ Clone the repository:
 ```bash
 git clone https://github.com/<your-username>/task-tracker-cli.git
 cd task-tracker-cli
+
+
+---
+
+## 🔗 Project URL
+
+https://github.com/jeevatrippy/Task-Tracker-Python
